@@ -1,20 +1,41 @@
 This project contains the links to the datasets and the code that was used for our study  ["This project contains the links to the datasets, and code that was used for our study"](https://www.biorxiv.org/content/early/2018/10/25/452532)
 
 
-# Data sharing 
+# Data 
+## Archival stability 
+We downloaded open access papers via PubMed from 10 systems and computational biology journals. Raw in XML format data is available [here](https://drive.google.com/drive/folders/1m-2I5qCJqEpYC26jFHSxuqJ-tLMHksFf). Our approach to extract software links from the downloaded papers and verify the archival stability of links is described in the Method section of the paper.  Timeout links were manually [verified](https://github.com/smangul1/test.good.software2/blob/master/manual.evaluation/manual.test.csv). 
+Links extracted from the abstracts and the body of the surveyed papers (n=48,393) are available in CSV format  [here](https://github.com/smangul1/test.good.software2/blob/master/analysis/links.bulk.csv).  
 
-**Archival stability.** We fully share data and script about the archival stability of the published tools and resources allowing anybody to reproduce the results of this paper. 
+The CVS file contains the following fields:
+type: abstract (extracted from Abstract) or body (extracted from the body of the paper)
+Journal: Name of the journal
+Year: Year the paper was published
+Link
+Code : HTTP status: 0-300 - success. 300-400 redicrection. 400 - broken link. -1 - time out.   See more details [here](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+Flag.uniqueness indicates if the link was present in one paper or was shared across multiple papers. 
 
-**Usability and installability**. We keep the software tools (n=99) used in usability analysis blinded on purpose. The goal is not to point a finger at specific tools, but to look at overarching trends in the field. Discussing the issues of a specific piece of software is beside the point of the paper and not something we wish to do at this point. 
+## Usability 
+We have randomly chosen 99 tools across various domains of computational biology. The methodology used to select tools and list of domains is presented in the Method Section of the paper. 
 
-In case, one is interested to reproduce the usability and installability results of the paper, the method section provides details on how and from which domains the tools were selected. If you end up replicating the results of the paper with different tools, please let us know. We are extremely interested to know the results. 
+Information about the usability of 99 tools is presented in CSV format  [here](https://github.com/smangul1/test.good.software2/blob/master/analysis/usability.99.tools.csv)
 
+The CVS file contains the following fields:
+toolID
+Name of the package manager the tools was available from, or NA if the tools was not available via the package manager
+Number of citations per year
+Number of executed commands during the installation process
+Number of commands suggested in the manual for installation
+Portion of undocumented commands 
+ Binary flag to indicate if the tool passed automatic installation test. Tools that require no manual intervention are considered to pass automatics installation test.
+Total Installation time 
+Binary flag to indicate how easy was to install the software tool. We categorized a tool as ‘easy to install’ if it could be installed in 15 minutes or less; ‘complex installation’ if it required more than 15 minutes but was successfully installed before the two hour limit; and ‘not installed’ if the tool could not be successfully installed within two hours 
+Binary flag to indicate if the example dataset was provided
 
-# Reproducing results with Jupyter notebooks
+# Reproducing results with Jupyter notebooks (in progress)
 
 We have shared Jupyter Notebooks and the raw data allowing to reproduce results and figures from the manuscripts. 
-* [Figure 1 Jupyter Notebook](https://github.com/smangul1/test.good.software2/blob/master/analysis/Figure1.ipynb) (in progress)
-* Figure 2 (in progress)
+* [Figure 1 Jupyter Notebook](https://github.com/smangul1/test.good.software/blob/master/analysis/Figure1.ipynb) 
+* Figure 2 
 
 
 
@@ -24,6 +45,8 @@ Mangul, Serghei, et al. "A comprehensive analysis of the usability and archival 
 
 # Contact 
 Please do not hesitate to contact us (smangul@ucla.edu, thiago.mosqueiro@gmail.com, blekhman@umn.edu) if you have any comments, suggestions, or clarification requests regarding the study or if you would like to contribute to this resource.
+
+
 
 
 
