@@ -1,7 +1,7 @@
 This project contains the links to the datasets and the code that was used for our study  ["This project contains the links to the datasets, and code that was used for our study"](https://www.biorxiv.org/content/early/2018/10/25/452532)
 
 
-# Which data is shared
+# Data sharing 
 
 **Archival stability.** We fully share data and script about the archival stability of the published tools and resources allowing anybody to reproduce the results of this paper. 
 
@@ -13,7 +13,7 @@ In case, one is interested to reproduce the usability and installability results
 # Reproducing results with Jupyter notebooks
 
 We have shared Jupyter Notebooks and the raw data allowing to reproduce results and figures from the manuscripts. 
-* [Figure 1 Jupyter Notebook](https://github.com/smangul1/test.good.software/blob/master/analysis/Figure1.ipynb) (in progress)
+* [Figure 1 Jupyter Notebook](https://github.com/smangul1/test.good.software2/blob/master/analysis/Figure1.ipynb) (in progress)
 * Figure 2 (in progress)
 
 
