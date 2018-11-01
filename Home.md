@@ -3,7 +3,7 @@ This project contains the links to the datasets and the code that was used for o
 
 # Data 
 ## Archival stability 
-We downloaded open access papers via PubMed from 10 systems and computational biology journals. Raw in XML format data is available [here](https://drive.google.com/drive/folders/1m-2I5qCJqEpYC26jFHSxuqJ-tLMHksFf). Our approach to extract software links from the downloaded papers and verify the archival stability of links is described in the Method section of the paper.  Timeout links were manually [verified](https://github.com/smangul1/test.good.software2/blob/master/manual.evaluation/manual.test.csv). 
+We downloaded open access papers via PubMed from 10 systems and computational biology journals. Raw data in XML format is available [here](https://drive.google.com/drive/folders/1m-2I5qCJqEpYC26jFHSxuqJ-tLMHksFf). Our approach to extract software links from the downloaded papers and verify the archival stability of links is described in the Methods section of the [paper](https://www.biorxiv.org/content/early/2018/10/25/452532).  Timeout links were manually [verified](https://github.com/smangul1/test.good.software2/blob/master/manual.evaluation/manual.test.csv). 
 Links extracted from the abstracts and the body of the surveyed papers (n=48,393) are available in CSV format  [here](https://github.com/smangul1/test.good.software2/blob/master/analysis/links.bulk.csv).  
 
 The CVS file contains the following fields:
@@ -15,20 +15,20 @@ Code : HTTP status: 0-300 - success. 300-400 redicrection. 400 - broken link. -1
 Flag.uniqueness indicates if the link was present in one paper or was shared across multiple papers. 
 
 ## Usability 
-We have randomly chosen 99 tools across various domains of computational biology. The methodology used to select tools and list of domains is presented in the Method Section of the paper. 
+We have randomly chosen 99 tools across various domains of computational biology. The methodology used to select tools and list of domains is presented in the Methods section of the [paper](https://www.biorxiv.org/content/early/2018/10/25/452532). 
 
 Information about the usability of 99 tools is presented in CSV format  [here](https://github.com/smangul1/test.good.software2/blob/master/analysis/usability.99.tools.csv)
 
 The CVS file contains the following fields:
 toolID
-Name of the package manager the tools was available from, or NA if the tools was not available via the package manager
+Name of the package manager from which the tools was available, or NA if the tools was not available via a package manager
 Number of citations per year
 Number of executed commands during the installation process
 Number of commands suggested in the manual for installation
-Portion of undocumented commands 
+Proportion of undocumented commands 
  Binary flag to indicate if the tool passed automatic installation test. Tools that require no manual intervention are considered to pass automatics installation test.
 Total Installation time 
-Binary flag to indicate how easy was to install the software tool. We categorized a tool as ‘easy to install’ if it could be installed in 15 minutes or less; ‘complex installation’ if it required more than 15 minutes but was successfully installed before the two hour limit; and ‘not installed’ if the tool could not be successfully installed within two hours 
+Binary flag to indicate how easy was to install the software tool. We categorized a tool as ‘easy to install’ if it could be installed in 15 minutes or less; ‘complex installation’ if it required more than 15 minutes but was successfully installed before the two-hour limit; and ‘not installed’ if the tool could not be successfully installed within two hours 
 Binary flag to indicate if the example dataset was provided
 
 # Reproducing results with Jupyter notebooks (in progress)
@@ -45,8 +45,3 @@ Mangul, Serghei, et al. "A comprehensive analysis of the usability and archival 
 
 # Contact 
 Please do not hesitate to contact us (smangul@ucla.edu, thiago.mosqueiro@gmail.com, blekhman@umn.edu) if you have any comments, suggestions, or clarification requests regarding the study or if you would like to contribute to this resource.
-
-
-
-
-
