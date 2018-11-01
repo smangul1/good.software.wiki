@@ -15,7 +15,7 @@ Links extracted from the abstracts and the body of the surveyed papers (n=48,393
 * Flag.uniqueness indicates if the link was present in one paper or was shared across multiple papers. 
 
 ## Usability 
-We have randomly chosen 99 tools across various domains of computational biology. The methodology used to select tools and list of domains is presented in the Methods section of the [paper](https://www.biorxiv.org/content/early/2018/10/25/452532). 
+We have randomly chosen 99 tools across various domains of computational biology. The methodology used to select tools and list of domains is presented in the Methods section of our [paper](https://www.biorxiv.org/content/early/2018/10/25/452532). 
 
 Information about the usability of 99 tools is presented in CSV format  [here](https://github.com/smangul1/good.software/blob/master/analysis/usability.99.tools.csv). The CVS file contains the following fields:
 * toolID
