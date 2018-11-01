@@ -4,8 +4,8 @@ This project contains the links to the datasets and the code that was used for o
 # Data 
 ## Archival stability
  
-We downloaded open access papers via PubMed from 10 systems and computational biology journals. Raw data in XML format is available [here](https://drive.google.com/drive/folders/1m-2I5qCJqEpYC26jFHSxuqJ-tLMHksFf). Our approach to extract software links from the downloaded papers and verify the archival stability of links is described in the Methods section of the [paper](https://www.biorxiv.org/content/early/2018/10/25/452532).  Timeout links were manually [verified](https://github.com/smangul1/test.good.software2/blob/master/manual.evaluation/manual.test.csv). 
-Links extracted from the abstracts and the body of the surveyed papers (n=48,393) are available in CSV format  [here](https://github.com/smangul1/test.good.software2/blob/master/analysis/links.bulk.csv). The CVS file contains the following fields:
+We downloaded open access papers via PubMed from 10 systems and computational biology journals. Raw data in XML format is available [here](https://drive.google.com/drive/folders/1m-2I5qCJqEpYC26jFHSxuqJ-tLMHksFf). Our approach to extract software links from the downloaded papers and verify the archival stability of links is described in the Methods section of the [paper](https://www.biorxiv.org/content/early/2018/10/25/452532).  Timeout links were manually [verified](https://github.com/smangul1/good.software/blob/master/manual.evaluation/manual.test.csv). 
+Links extracted from the abstracts and the body of the surveyed papers (n=48,393) are available in CSV format  [here](https://github.com/smangul1/good.software/blob/master/analysis/links.bulk.csv). The CVS file contains the following fields:
 * type: abstract (extracted from Abstract) or body (extracted from the body of the paper)
 * Journal: Name of the journal
 * Year: Year the paper was published
@@ -16,24 +16,22 @@ Links extracted from the abstracts and the body of the surveyed papers (n=48,393
 ## Usability 
 We have randomly chosen 99 tools across various domains of computational biology. The methodology used to select tools and list of domains is presented in the Methods section of the [paper](https://www.biorxiv.org/content/early/2018/10/25/452532). 
 
-Information about the usability of 99 tools is presented in CSV format  [here](https://github.com/smangul1/test.good.software2/blob/master/analysis/usability.99.tools.csv)
-
-The CVS file contains the following fields:
-toolID
-Name of the package manager from which the tools was available, or NA if the tools was not available via a package manager
-Number of citations per year
-Number of executed commands during the installation process
-Number of commands suggested in the manual for installation
-Proportion of undocumented commands 
- Binary flag to indicate if the tool passed automatic installation test. Tools that require no manual intervention are considered to pass automatics installation test.
-Total Installation time 
-Binary flag to indicate how easy was to install the software tool. We categorized a tool as ‘easy to install’ if it could be installed in 15 minutes or less; ‘complex installation’ if it required more than 15 minutes but was successfully installed before the two-hour limit; and ‘not installed’ if the tool could not be successfully installed within two hours 
-Binary flag to indicate if the example dataset was provided
+Information about the usability of 99 tools is presented in CSV format  [here](https://github.com/smangul1/good.software/blob/master/analysis/usability.99.tools.csv). The CVS file contains the following fields:
+* toolID
+* Name of the package manager from which the tools was available, or NA if the tools was not available via a package manager
+* Number of citations per year
+* Number of executed commands during the installation process
+* Number of commands suggested in the manual for installation
+* The proportion of undocumented commands 
+* Binary flag to indicate if the tool passed automatic installation test. Tools that require no manual intervention are considered to pass automatics installation test.
+* The total Installation time 
+* Binary flag to indicate how easy was to install the software tool. We categorized a tool as ‘easy to install’ if it could be installed in 15 minutes or less; ‘complex installation’ if it required more than 15 minutes but was successfully installed before the two-hour limit; and ‘not installed’ if the tool could not be successfully installed within two hours 
+* Binary flag to indicate if the example dataset was provided
 
 # Reproducing results with Jupyter notebooks (in progress)
 
 We have shared Jupyter Notebooks and the raw data allowing to reproduce results and figures from the manuscripts. 
-* [Figure 1 Jupyter Notebook](https://github.com/smangul1/test.good.software/blob/master/analysis/Figure1.ipynb) 
+* [Figure 1 Jupyter Notebook](https://github.com/smangul1/good.software/blob/master/analysis/Figure1.ipynb) 
 * Figure 2 
 
 
