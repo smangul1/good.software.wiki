@@ -1,4 +1,4 @@
-This project contains the links to the datasets and the code that was used for our ["study"](https://www.biorxiv.org/content/early/2018/10/25/452532)
+This project contains the links to the datasets and the code that was used for our ["A comprehensive analysis of the usability and archival stability of omics computational tools and resources"](https://www.biorxiv.org/content/early/2018/10/25/452532)
 
 
 # Data 
