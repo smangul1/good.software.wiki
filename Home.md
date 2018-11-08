@@ -34,7 +34,7 @@ Information about the usability of 99 tools is presented in CSV format  [here](h
 
 # Reproducing results
 
-We have prepared Jupyter Notebooks that utilize the raw data described above to reproduce the results and figures presented in our manuscript.
+We have prepared Jupyter Notebooks that utilize the raw data described above to reproduce the results and figures presented in our [manuscript](https://www.biorxiv.org/content/early/2018/10/25/452532).
 
 * [Figure 1 Jupyter Notebook](http://nbviewer.jupyter.org/github/smangul1/good.software/blob/master/analysis/Figure1.ipynb) 
 * [ Figure 2 Jupyter Notebook](https://github.com/smangul1/good.software/blob/master/analysis/Figure2.ipynb)
