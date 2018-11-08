@@ -1,5 +1,8 @@
 This project contains the links to the datasets and the code that was used for our study : ["A comprehensive analysis of the usability and archival stability of omics computational tools and resources"](https://www.biorxiv.org/content/early/2018/10/25/452532)
 
+# How to cite this study
+Mangul, Serghei, et al. "A comprehensive analysis of the usability and archival stability of omics computational tools and resources." bioRxiv, doi: https://doi.org/10.1101/452532
+
 
 # Data 
 ## Archival stability
@@ -36,10 +39,6 @@ We have shared Jupyter Notebooks and the raw data allowing to reproduce results 
 * [ Figure 2 Jupyter Notebook](https://github.com/smangul1/good.software/blob/master/analysis/Figure2.ipynb)
 
 
-
-
-# How to cite this study
-Mangul, Serghei, et al. "A comprehensive analysis of the usability and archival stability of omics computational tools and resources." bioRxiv, doi: https://doi.org/10.1101/452532
 
 # Contact 
 Please do not hesitate to contact us (smangul@ucla.edu, thiago.mosqueiro@gmail.com, blekhman@umn.edu) if you have any comments, suggestions, or clarification requests regarding the study or if you would like to contribute to this resource.
