@@ -32,7 +32,7 @@ Information about the usability of 99 tools is presented in CSV format  [here](h
 # Reproducing results with Jupyter notebooks (in progress)
 
 We have shared Jupyter Notebooks and the raw data allowing to reproduce results and figures from the manuscripts. 
-* [Figure 1 Jupyter Notebook](https://github.com/smangul1/good.software/blob/master/analysis/Figure1.ipynb) 
+* [Figure 1 Jupyter Notebook](http://nbviewer.jupyter.org/github/smangul1/good.software/blob/master/analysis/Figure1.ipynb) 
 * [ Figure 2 Jupyter Notebook](https://github.com/smangul1/good.software/blob/master/analysis/Figure2.ipynb)
 
 
