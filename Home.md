@@ -32,12 +32,12 @@ Information about the usability of 99 tools is presented in CSV format  [here](h
 * Binary flag to indicate how easy was to install the software tool. We categorized a tool as ‘easy to install’ if it could be installed in 15 minutes or less; ‘complex installation’ if it required more than 15 minutes but was successfully installed before the two-hour limit; and ‘not installed’ if the tool could not be successfully installed within two hours 
 * Binary flag to indicate if the example dataset was provided
 
-# Reproducing results with Jupyter notebooks (in progress)
+# Reproducing results
 
-We have shared Jupyter Notebooks and the raw data allowing to reproduce results and figures from the manuscripts. 
+We have prepared Jupyter Notebooks that utilize the raw data described above to reproduce the results and figures presented in our manuscript.
+
 * [Figure 1 Jupyter Notebook](http://nbviewer.jupyter.org/github/smangul1/good.software/blob/master/analysis/Figure1.ipynb) 
 * [ Figure 2 Jupyter Notebook](https://github.com/smangul1/good.software/blob/master/analysis/Figure2.ipynb)
-
 
 
 # Contact 
